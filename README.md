@@ -34,9 +34,3 @@
 The app asks for camera and motion permissions the first time. It needs both: the camera for the live view and motion sensors for the horizon and the level. Everything you save (photos, lines, points and settings) stays on the phone inside the app.
 
 ## Something that surprised me about mobile development
-
-_TODO (write this yourself, no AI)._
-
-## AI review
-
-_TODO: after `REVIEW.md` is added, note here in a sentence any finding you decided not to fix and why._
