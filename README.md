@@ -4,19 +4,7 @@
   <tr>
     <td><img src="images/editor-lines.jpeg" alt="Editor with lines drawn from VP1, VP2 and VP3 on a building photo" width="120" /></td>
     <td><img src="images/editor-adjust.jpeg" alt="Editor zoomed out to show vanishing points outside the photo" width="120" /></td>
-  </tr>
-</table>
-
-## What it does and why I chose it
-
-_TODO (write this yourself, 1–2 sentences, no AI)._
-
-## Screens
-
-_TODO (write this yourself, no AI): what each screen does and what you can do on it: Camera, Editor, Gallery, Perspective menu, Learn._
-
-## How to set up and run
-
+  
 - **Expo SDK:** 58 (Expo Router, React Native 0.88)
 - **Device used:** iPhone 17 with **Expo Go** from the App Store (no simulator)
 - **Requirements:** Node.js 22.13 or newer, and a free Expo account
